@@ -1,0 +1,8 @@
+# Databasuppgifter
+includes/config.php
+
+# Miljövariabler
+.env
+
+# Lokala inställningar
+.vscode/
