@@ -1,5 +1,13 @@
 <?php
 
+// Startar sessionen
+session_start();
+
+// Skapar en säkerhetstoken för CSRF-skydd
+if (!isset($_SESSION["csrf_token"])) {
+    $_SESSION["csrf_token"] = bin2hex(random_bytes(32));
+}
+
 require_once("classes/Bucketlist.class.php");
 
 $bucketlist = new Bucketlist();
@@ -10,6 +18,16 @@ $error = "";
 
 // Hanterar formulär
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
+
+    // Kontrollerar säkerhetstoken
+    if (
+        !isset($_POST["csrf_token"]) ||
+        !is_string($_POST["csrf_token"]) ||
+        !hash_equals($_SESSION["csrf_token"], $_POST["csrf_token"])
+    ) {
+        http_response_code(403);
+        exit("Ogiltig säkerhetstoken. Ladda om sidan och försök igen.");
+    }
 
     // Lägger till en dröm
     if (isset($_POST["add"])) {
@@ -93,6 +111,9 @@ require_once("includes/header.php");
     <?php endif; ?>
 
     <form method="post" action="bucketlist.php" class="dream-form">
+
+        <input type="hidden" name="csrf_token"
+            value="<?= htmlspecialchars($_SESSION["csrf_token"]) ?>">
 
         <div class="form-group">
             <label for="name">Vad drömmer du om?</label>
@@ -195,6 +216,9 @@ require_once("includes/header.php");
                         </p>
 
                         <form method="post" action="bucketlist.php">
+
+                            <input type="hidden" name="csrf_token"
+                                value="<?= htmlspecialchars($_SESSION["csrf_token"]) ?>">
 
                             <input
                                 type="hidden"
