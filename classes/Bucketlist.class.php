@@ -53,9 +53,9 @@ class Bucketlist
 
         // Validerar inmatningen.
         if (
-            empty($name) ||
-            empty($description)  ||
-            mb_strlen($name) > 100 ||
+            $name === "" ||
+            $description === "" ||
+            preg_match('/^.{1,100}$/us', $name) !== 1 ||
             $priority < 1 ||
             $priority > 3
         ) {
