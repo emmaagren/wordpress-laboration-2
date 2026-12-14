@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?= htmlspecialchars($pageTitle ?? "Dreams & Sparkles") ?></title>
 
-    <link rel="stylesheet" href="/CSS/style.css">
+    <link rel="stylesheet" href="CSS/style.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,7 +18,7 @@
 
         <div class="branding">
             <a href="index.php" class="logo">Dreams &amp; Sparkles</a>
-            <p class="tagline">Dream big, sprkle more.</p>
+            <p class="tagline">Dream big, sparkle more.</p>
         </div>
 
         <nav class="main-nav" aria-label="Huvudmeny">
@@ -27,7 +27,7 @@
                 <li><a href="bucketlist.php">Min bucketlist</a></li>
                 <li><a href="ai.php">AI &amp; reflektioner</a></li>
             </ul>
-        </nav>
+        </nav> 
 
     </header>
     <main>
