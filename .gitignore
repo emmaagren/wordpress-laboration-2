@@ -1,6 +1,8 @@
 # Databasuppgifter
 includes/config.php
 
+wp-config.php
+
 # Miljövariabler
 .env
 
