@@ -23,14 +23,14 @@ require_once("includes/header.php");
     <h2>Hur jag har använt AI</h2>
 
     <p>
-        Under laborationen har jag använt ChatGPT som stöd
+        Under den här laborationen har jag använt ChatGPT som stöd
         vid planering, programmering, felsökning och design.
-        AI har hjälpt mig att dela upp arbetet i mindre steg
-        och att förstå hur olika delar av webbplatsen samverkar.
+        AI har hjälpt mig att strukturera upp arbetet och dela upp det i mindre steg
+        samt att förstå hur olika delar av webbplatsen samverkar.
     </p>
 
     <p>
-        Jag har även använt AI för att få kodförslag och
+        Jag har också använt AI för att få kodförslag och
         förklaringar av bland annat objektorienterad PHP,
         databasanslutningar, formulärhantering och
         prepared statements.
@@ -85,32 +85,27 @@ require_once("includes/header.php");
     <h2>AI-genererade bilder</h2>
 
     <p>
-        Utöver programmering och felsökning har jag även
-        använt AI för att skapa bilder till webbplatsens
-        inspirationsgalleri. Målet var att skapa bilder
-        som passar webbplatsens färgpalett och visuella
-        uttryck.
+        Förutom programmering och felsökning har jag även
+        använt AI för att skapa bilder till webbplatsen. Tanken var att skapa bilder
+        som passade in i webbplatsens layout utan att behöva ta hänsyn till äganderätt.
     </p>
 
     <p>
-        De första bilderna upplevde jag som alltför
-        rosa och konstgjorda. Genom att ge AI nya
-        instruktioner kunde jag få fram bilder med
-        naturligare färger, mjukare ljus och ett mer
-        verklighetstroget uttryck.
+        De första bilderna var som plockade ur en barnfilm,
+        väldigt konstgjorda och skarpa med onaturliga färger.
+        Efter några försök fick jag fram bilder som passade in på webbplatsen 
+        även om det fortfarande är tydligt att det är AI-genererade bilder.
     </p>
 
     <p>
-        Bilderna har därefter optimerats och konverterats
+        Bilderna har optimerats och konverterats
         till WebP för att minska filstorleken och förbättra
         webbplatsens prestanda.
     </p>
 
     <p>
-        Arbetet visade att AI även kan vara ett kreativt
-        verktyg inom webbutveckling, men att det krävs
-        mänsklig bedömning och återkoppling för att
-        resultatet ska motsvara den önskade designen.
+        Det här var ett tidseffektivt sätt att ta fram väldigt specifika bilder på, 
+        resultatet är acceptabelt men inte optimalt.
     </p>
 
 </section>
@@ -122,24 +117,33 @@ require_once("includes/header.php");
     <h2>Vad har jag lärt mig?</h2>
 
     <p>
-        AI har varit ett användbart verktyg under arbetet
-        med laborationen. Genom att arbeta stegvis och testa
-        funktionerna efter hand har jag kunnat få en bättre
-        förståelse för hur PHP och databaser fungerar tillsammans.
+        AI har varit ett smidigt och användbart verktyg som framförallt 
+        bidragit till ett tidseffektivt skapande. 
+     Att utveckla tillsammans med AI har gett mig en möjlighet att få ingående 
+     förklaringar vid varje nytt moment utan att jag har behövt lägga lika mycket tid på att 
+     söka information. I vanliga fall frågar jag AI om specifika saker mer som ett uppslagsverk 
+     där man söker information vid problem, nu är det mer som att jag har haft en lärare bredvid mig under 
+     tiden jag arbetat. Jag har därmed fått information och förklaringar i små portioner men mer kontunierligt 
+     under hela processen. Det har gjort det mer lättsmält och bidragit till en högre förståelse för 
+     arbetet.
     </p>
 
     <p>
         Ett konkret exempel är problemen med databasens
         portinställningar. Eftersom min utvecklingsmiljö
         använder port 3307 behövde kod och inställningar
-        anpassas efter detta.
+        anpassas efter detta, i vanliga fall hade detta tagit lång 
+        tid att felsöka och åtgärda. Nu löste jag problemet
+        med hjälp av AI inom några få minuter.
     </p>
 
     <p>
-        Min slutsats är att AI kan vara ett värdefullt stöd
-        inom webbutveckling, men att det fortfarande är
-        viktigt att själv förstå, granska och testa koden.
-        Ansvaret för slutresultatet ligger hos utvecklaren.
+        Min slutsats är att AI kan vara ett mycket värdefullt stöd
+        inom webbutveckling, både för att lära men också för att spara tid.
+        Det är dock viktigt att själv förstå, granska och testa koden.
+        AI har ofta fel och utvecklaren måste kunna se och förstå 
+        när något inte stämmer. 
+        Ansvaret för slutresultatet ligger alltid hos utvecklaren.
     </p>
 
 </section>
